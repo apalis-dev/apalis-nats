@@ -7,6 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- *deps(deps)*: bump tokio from 1.54.1 to 1.54.2 ([#56](https://github.com/apalis-dev/apalis-nats/pull/56))
 ## [0.4.0](https://github.com/apalis-dev/apalis-nats/releases/tag/v0.4.0)
 
 - *deps(deps)*: bump apalis-workflow from 1.2.0 to 1.3.0 ([#52](https://github.com/apalis-dev/apalis-nats/pull/52))
